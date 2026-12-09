@@ -3,8 +3,6 @@ from typing import ParamSpec
 
 import polars as pl
 
-DEFAULT_BATCH_SIZE = 50_000
-
 P = ParamSpec("P")
 
 

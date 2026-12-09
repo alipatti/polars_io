@@ -1,8 +1,7 @@
 # polars_io
 
-Lazily read fixed-width
-(`.txt`, `.dat`, etc.)
-and newline-delimited (`.txt`) files in [`polars`](https://pola.rs).
+Lazily read fixed-width files
+(`.txt`, `.dat`, etc.) in [`polars`](https://pola.rs).
 
 ## Installation
 
@@ -56,3 +55,8 @@ Use one of these instead:
   `output_format="polars"` for `.xpt` files.
 
 Pin `polars_io==0.5.0` to keep the old readers.
+
+## Newline-Delimited Files
+
+Versions after 0.5.0 no longer include `scan_lines` and `read_lines`.
+Use the built-in `pl.scan_lines` and `pl.read_lines` instead.
