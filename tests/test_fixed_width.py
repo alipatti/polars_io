@@ -8,7 +8,7 @@ from polars.testing import assert_frame_equal
 
 import polars_io
 
-URL = "https://seer.cancer.gov/popdata/yr1969_2023.20ages/ma.1969_2023.20ages.txt.gz"
+URL = "https://seer.cancer.gov/popdata/yr1969_2024.20ages/ma.1969_2024.20ages.txt.gz"
 
 COL_LENGTHS = {
     "Year": (0, 4),
