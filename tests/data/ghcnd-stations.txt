@@ -1,0 +1,512 @@
+ACW00011604  17.1167  -61.7833   10.1    ST JOHNS COOLIDGE FLD                       
+AR000000015 -30.0300  -58.3000   83.0    SAN JAIME DE ARRUABARRENA                   
+ASN00003068 -18.5075  123.4561  120.0    DAMPIER DOWNS                               
+ASN00006042 -24.4117  115.3958  370.0    MOUNT SANDIMAN                              
+ASN00007204 -26.6131  118.5367  517.0    MEEKATHARRA MILOS AWS COMPARIS              
+ASN00008259 -28.3333  115.1000 -999.9    WEIRMONGER                                  
+ASN00009232 -31.1833  115.8000 -999.9    KURRIE                                      
+ASN00009738 -33.4531  116.3025  260.0    MUJA POWER STATION                          
+ASN00010035 -31.6494  117.2331  220.0    CUNDERDIN                                   
+ASN00010311 -31.8997  116.7650  179.0    YORK                                   94623
+ASN00010769 -33.9000  118.4000 -999.9    ONGERUP ROCK                                
+ASN00012070 -32.9803  121.6433  250.0    SALMON GUMS                                 
+ASN00013035 -27.0336  122.4439  450.0    DELETA STATION                              
+ASN00014608 -16.2553  133.3686   11.6    SAINT VIDGEON                               
+ASN00015506 -21.5194  134.0000  610.0    NEUTRAL JUNCTION                            
+ASN00017004 -28.8921  136.1688  105.0    ANNA CREEK                                  
+ASN00018132 -33.3617  137.3767    7.0    MUNYEROO                                    
+ASN00021004 -33.5643  138.7595  385.0    BOOBOROWIE                                  
+ASN00023038 -34.3583  138.2900    9.0    WILD HORSE PLAINS                           
+ASN00023808 -35.3001  138.6415  262.0    YUNDI                                       
+ASN00025052 -34.5500  139.7500   45.0    SWAN REACH (REACHVIEW)                      
+ASN00028016 -15.0439  143.7614   30.0    MARY VALLEY STATION                         
+ASN00030086 -19.1833  143.5167  444.0    IONA STATION                                
+ASN00031209 -15.4461  145.1861    4.8    COOKTOWN AIRPORT                       95283
+ASN00033093 -20.7967  148.5483   91.0    PANDANUS CK FOREST 658                      
+ASN00034077 -21.5297  148.2353  350.0    LAKE ELPHINSTONE STATION                    
+ASN00035257 -24.4333  145.7167 -999.9    NORTHAMPTON DNS OUTSTN                      
+ASN00037086 -21.9167  142.8667 -999.9    COOINDA                                     
+ASN00039168 -25.1025  152.5603    5.0    WOODGATE STORE                              
+ASN00040104 -27.9490  152.6235  101.0    ENGLESBERG VILLAGE                          
+ASN00040365 -26.0528  152.3919   79.0    WOOLOOGA                                    
+ASN00040704 -27.6833  153.1000 -999.9    MARSDEN                                     
+ASN00041063 -28.0106  151.5856  412.0    LEYBURN POST OFFICE                         
+ASN00041328 -27.9778  151.5592  408.0    ALFALFA                                     
+ASN00042084 -26.9333  150.4167 -999.9    MOGUL DOWNS                                 
+ASN00044134 -26.5722  147.3564  423.0    LILLYPOOL                                   
+ASN00046115 -31.3854  144.0422   90.0    TILPA (TREVALLYN)                           
+ASN00048138 -31.7000  144.6000 -999.9    BULLA BULLA STATION                         
+ASN00050047 -32.5667  146.7500  250.0    TALLEBUNG (VERMONT HILL)                    
+ASN00052020 -28.9786  148.9899  160.0    MUNGINDI POST OFFICE                   94520
+ASN00054100 -29.2000  151.1000 -999.9    MOORLANDS (ASHFORD)                         
+ASN00055214 -31.6000  151.2000 -999.9    HANGING ROCK 1                              
+ASN00056157 -30.2000  151.8833 -999.9    OBAN                                        
+ASN00058079 -29.7619  153.1047   15.0    PILLAR VALLEY                               
+ASN00060012 -31.6333  152.3000  570.0    ELANDS POST OFFICE                          
+ASN00061141 -32.9500  151.4000 -999.9    QUORROBOLONG (EMMAVALE)                     
+ASN00062027 -33.0000  149.1000  632.2    SHEPHERDS CREEK                             
+ASN00063195 -33.0667  149.9333  759.9    ROUND SWAMP                                 
+ASN00066029 -33.9667  151.1000   61.0    HURSTVILLE MCLEOD STREET                    
+ASN00067118 -33.7431  150.8356   50.0    OAKHURST (LAWTON PLACE)                     
+ASN00069020 -35.5000  150.4000 -999.9    MURRAMURRANG                                
+ASN00070152 -34.7500  149.7333  640.1    GOULBURN H.M.TRAINING CENTRE                
+ASN00072043 -35.7780  148.0141  655.0    TUMBARUMBA POST OFFICE                 94918
+ASN00074042 -35.6408  145.5762  110.0    FINLEY POST OFFICE                          
+ASN00075060 -35.0000  145.3000 -999.9    STEAM PLAINS 2                              
+ASN00077033 -35.3833  142.1869   72.0    PATCHEWOLLOCK                               
+ASN00080011 -36.0000  145.0000 -999.9    CUMEROOGUNGA ABORIGINAL SETTLE              
+ASN00082027 -36.6000  146.4000 -999.9    MEADOW CREEK                                
+ASN00084053 -37.5000  148.1833 -999.9    BUCHAN STATE SCHOOL                         
+ASN00085181 -38.6167  146.1500 -999.9    FOSTER NORTH (RADCLIFFE)                    
+ASN00086165 -37.8000  145.0500 -999.9    CANTERBURY STATE SCHOOL                     
+ASN00087062 -37.7000  144.7667  105.7    SYDENHAM                                    
+ASN00089000 -37.2833  142.9500  332.2    ARARAT POST OFFICE                          
+ASN00090156 -38.0833  141.4667 -999.9    MOUNY VANDYKE (LYONS)                       
+ASN00091236 -41.5128  146.8303  186.0    WESTBURY (BIRRALEE ROAD)                    
+ASN00093030 -42.0000  147.3000 -999.9    ROSS (BENDERMEER)                           
+ASN00095003 -42.7097  146.8983   27.0    BUSHY PARK (BUSHY PARK ESTATES         94964
+ASN00099023 -40.1883  148.1178   71.0    MILEARA PARK                                
+BLM00085151 -14.7330  -68.4170 1415.0    APOLO                                  85151
+BR000357003  -3.9000  -57.5000    0.0    MUCAJA                                      
+BR000841017  -8.0100  -41.5000  249.0    PEDRA REDONDA                               
+BR001250000 -12.8200  -50.3400  254.0    FAZENDA PIRATININGA                         
+BR001642014 -16.5900  -42.9200    0.0    GRAO MOGOL                                  
+BR001845004 -18.8400  -45.8500 1035.0    LAGOA DO GOUVEIA                            
+BR002040000 -20.3600  -40.6600  452.0    DOMINGOS MARTINS (DNOS)                     
+BR002144003 -21.9900  -44.9400  912.0    CAXAMBU                                     
+BR002254001 -22.4000  -54.7900  328.0    DOURADOS                                    
+BR002653001 -26.4500  -53.0800  920.0    CAMPO ERE  DNAEE-EMPASC                     
+BR003153006 -31.1300  -53.0500  120.0    PASSO DA CAPELA                             
+BR00B8-0330 -20.3000  -51.0500  350.0    ESMERALDA                                   
+BR00C6-1040 -21.3700  -49.8800  410.0    BAIRRO DO FARELO                            
+BR00D4-0980 -22.3700  -47.9800  660.0    CAMPO REDONDO                               
+BR00E2-1010 -23.2300  -45.8500  570.0    BAIRRO DOS PUTINS  E2-101                   
+BR00E5-0350 -23.6000  -48.3200  610.0    RECHA                                       
+BR027829260  -4.4800  -43.8800   48.0    CODO                                        
+BR037181330  -5.5800  -40.8500  430.0    TRES IRMAOS                                 
+BR038049980  -5.4700  -37.5200   36.0    GOVERNADOR DIX-SEPT ROSADO                  
+BR038422540  -7.1000  -38.7300  480.0    CUNCAS                                      
+BR038755920  -8.7700  -37.0500  475.0    AMARO                                       
+BR047364340 -11.7000  -41.8500    0.0    JACARE                                      
+BR048103330 -10.6800  -39.8500  373.0    ITIUBA                                      
+BR057317280 -16.8700  -44.3700  630.0    SAO JOAO DA LAGOA                           
+CAN02301000  64.1933  -83.3594   62.2 NU CORAL HARBOUR A                GSN     71915
+CAN040318MN  49.0500 -105.4833  756.0 SK CORONACH SPC                           71516
+CAN08101746  45.6000  -64.9500   42.7 NB FUNDY PARK (ALMA) CS                   71191
+CA1BC000171  48.9262 -123.7193  465.1 BC CHEMAINUS 0.1 ESE                           
+CA1NB000060  45.6220  -64.7828   32.0 NB WATERSIDE 4.0 E                             
+CA1ON000072  44.4061  -78.3888  249.3 ON YOUNGSTOWN 1.6 NE                           
+CA1ON000571  42.8580  -81.4944  230.1 ON MOUNT BRYDGES 5.6 S - AGRIS                 
+CA1ON001112  42.9824  -80.8235  375.5 ON SALFORD 1.7 S UTRCA                         
+CAN01012052  48.9333 -124.4833  189.0 BC COWICHAN LAKE NITINAT                       
+CAN01036243  50.4333 -127.4833  102.0 BC PORT ALICE TOWNSITE                         
+CAN01081469  51.7500 -124.4667 1158.2 BC CHARLIE CREEK RANCH                         
+CAN01102910  49.2000 -122.6167    6.1 BC FORT LANGLEY                                
+CAN01120475  50.4000 -119.2833  502.9 BC ARMSTRONG GRANDVIEW                         
+CAN01160483  50.5000 -119.2167  505.0 BC ARMSTRONG HULLCAR                           
+CAN0118L6C0  56.0800 -121.9719  690.0 BC HUDSON HOPE BRENOT CREEK                    
+CAN02202800  65.2825 -126.8003   72.5 NT NORMAN WELLS A                              
+CAN03012235  53.4456 -113.4775  694.2 AB EDMONTON AB RESEARCH PARK                   
+CAN030237FM  52.5333 -113.1167  838.2 AB LAMERTON                                    
+CAN0303S001  50.7917 -114.2139 1264.0 AB CROSS CONSERVATION AREA                     
+CAN03062966  55.5667 -116.1500  609.6 AB GROUARD                                     
+CAN03074320  55.7167 -116.9500  623.0 AB MCLENNAN CDA EPF                            
+CAN04016080  50.4167 -105.0000  576.7 SK PENSE                                       
+CAN04043920  51.4667 -109.1667  683.4 SK KINDERSLEY KY                               
+CAN04088720  52.7500 -102.8333  421.5 SK WEEKES                                      
+CAN05023210  49.9333  -97.1000  231.6 MB WINNIPEG E KILDONAN                         
+CAN05062921  55.8047  -97.8625  224.0 MB THOMPSON A                             71079
+CAN06061870  46.4833  -81.0500  274.3 ON COPPER CLIFF                                
+CAN06106098  45.4000  -75.6333   71.3 ON OTTAWA RIDEAU WARD                          
+CAN06122849  43.7667  -81.7000  213.4 ON GODERICH MUNICIPAL A                        
+CAN06145064  42.9000  -81.7000  213.4 ON METCALFE                                    
+CAN06157976  43.5500  -80.0167  327.7 ON SPEYSIDE IHD                                
+CAN07017220  46.4500  -72.8000  106.7 QC ST ETIENNE DES GRES                         
+CAN07028126  45.4333  -71.6833  241.4 QC SHERBROOKE A                                
+CAN07052601  48.7753  -64.4797   34.1 QC GASPE A                                71188
+CAN07094120  48.7833  -79.2167  244.1 QC LA SARRE                                    
+CAN08104950  45.2000  -66.1333   24.4 NB SHELDON POINT                               
+CAN08205120  45.1333  -64.5000   30.2 NS SHEFFIELD MILLS                             
+CAN08403082  48.9500  -55.7500   82.0 NL RED CLIFF                                   
+CHM00053863  37.0330  111.9170  745.0    JIEXIU                                 53863
+DA000021100  56.7667    8.3167   18.0    VESTERVIG                                   
+FIE00142351  60.4667   26.2167  120.0    LOVIISA KESKUSTA                            
+FIE00143752  62.1500   25.3831  199.0    KORPILAHTI YLA-MUURATJARVI RIN              
+FIE00145151  64.3306   23.4503    3.0    KALAJOKI ULKOKALLA                          
+FIE00146573  67.6556   28.7131  209.0    SAVUKOSKI RUUVAOJA                          
+GG000037267  42.7000   41.4670    5.0    OCEMCIRI                               37267
+GME00121174  50.4978    9.9439  921.0    WASSERKUPPE                            10544
+GME00124558  53.9603   10.3306   40.0    KLEIN RONNAU                                
+GME00127918  49.2519   11.0944  340.0    ROTH BEI NURNBERG                           
+GME00131207  53.5331    8.1667    6.0    WILHELMSHAVEN (FLUGPLATZ)                   
+GMW00035109  52.5833   10.0333   40.2    CELLE                                       
+IN001021000  14.9200   78.0300  239.0    TADPATRI                                    
+IN001131301  16.4200   77.8500  330.0    SARLASAGAR                                  
+IN004020102  27.4200   83.9200   91.0    BHAISALOTAN                                 
+IN004142501  26.0000   84.2800   68.0    RAGHUNATHPUR                                
+IN005161401  23.3500   73.4700  146.0    MALPUR                                      
+IN009042000  18.0800   77.4300  639.0    SANTHPUR(AURAD)                             
+IN009180300  13.9300   75.6300  571.0    SHIMOGA         OBSY                        
+IN011130200  21.7200   81.5300  285.0    BEMETARA                                    
+IN012020502  20.4800   77.4800  437.0    KARANJIA                                    
+IN012240200  19.3500   72.8000    5.0    BASSEIN                                     
+IN018120300  30.7500   76.6500  280.0    KHARAR                                      
+IN019210500  25.6700   73.5800  260.0    KHARCHI                                     
+IN020082700  10.0800   77.9300  194.0    PERANAI                                     
+IN023100700  28.7000   79.6700  184.0    KUNDHRA                                     
+IN024010201  23.1700   86.9300  133.0    INDPUR                                      
+ITM00016064  45.5300    8.6690  178.6    CAMERI                                 16064
+JOM00040260  32.1610   37.1490  676.7    PRINCE HASAN                           40260
+KZ000035263  50.9000   66.6000  294.0    IMENI LENIN.KOMSOMOLA                  35263
+LEM00040100  33.8210   35.4880   26.5    RAFIC HARIRI INTL                      40100
+MOM00060220  31.3980   -9.6820  117.0    ESSAOUIRA                              60220
+MXN00002051  29.7167 -114.7000  479.8    SAN LUIS BAJA CALIFORNIA                    
+MXN00004023  19.8333  -90.2667    9.8    NILCHI                                      
+MXN00007051  16.8500  -91.7833  739.7    EL ROSARIO (CFE)                            
+MXN00008041  27.4333 -108.0000 1699.9    CUITECO                                     
+MXN00009047  19.4500  -99.1833 2254.9    COLONIA TACUBA                              
+MXN00011114  20.0333 -100.9333 2039.7    EL REFUGIO                                  
+MXN00012232  16.7000  -99.4000   14.9    TECOMATE                                    
+MXN00014123  20.9833 -101.9833 1959.9    SAN DIEGO DE ALEJANDRIA                     
+MXN00015125  19.5000  -98.8667 2249.7    TEXCOCO (DGE)                               
+MXN00016052  19.9167 -100.8500 1920.8    HUINGO                                      
+MXN00018023  21.2833 -104.8667  933.0    MIRAVALLES                                  
+MXN00020048  16.4333  -95.0167   29.9    JUCHITAN DE ZARAGOZA                        
+MXN00020368  17.5167  -97.7167 2077.8    SAN ANTONIO MONTEVERDE                      
+MXN00022018  20.5333 -100.4333 1816.0    VILLA CORREGIDORA                           
+MXN00024172  21.8500 -100.0167 1005.8    MANANTIAL DE MEDIA LUNA                     
+MXN00026088  29.2833 -109.7333  335.0    SAN PEDRO DE LA CUEVA (CFE)                 
+MXN00027090  17.9667  -91.6000    9.8    EL PIPILA                                   
+MXN00030024  19.3500  -96.7000  514.8    CERRO COLORADO (CFE)                        
+MXN00030326  17.3167  -94.4333  100.0    POBLADO NUEVE                               
+MXN00032130  22.6167 -103.6500 2084.8    EL ROMERILLO                                
+NLE00102007  52.3000    5.0331   -2.0    WEESP                                       
+NLE00152468  52.9267    4.7808    1.0    DE KOOY                                     
+NOE00111102  64.7419   12.8458  140.0    NAMSSKOGAN                                  
+NU000055002  12.9500  -85.8600  790.0    HACIENDA SAN FRANCISCO                      
+RPM00098646  10.3080  123.9790    9.4    MACTAN CEBU INTL                       98646
+RQC00668301  18.4000  -66.0667   29.9 PR RIO PIEDRAS                                 
+RSM00024585  64.5660  143.2000  523.0    UST-NERA                               24585
+RSM00028346  57.3670   61.9170  177.0    ARTEMOVSKY                             28346
+RSM00030708  52.0500  101.0670 2083.0    ILCIR                                  30708
+RSM00034445  49.2170   41.8330   91.0    BOKOVSKAJA                             34445
+SF000423250 -33.4300   19.1800  268.0    KLUITJESKRAAL (BOS)                         
+SF001406160 -31.2700   22.8500 1280.0    STERLING                                    
+SF002637920 -29.2000   27.4800 1593.0    LADYBRAND (SKL)                             
+SF004354000 -26.6700   26.2300 1542.0    WERK-MET-LUS                                
+SF007233630 -23.0500   30.2200  762.0    KLEIN AUSTRALIE (BOS)                       
+SPE00175681  41.5106    0.8564  283.0    LES BORGES BLANQUES                         
+SWE00137760  56.4000   12.9700  202.0    BINGSGARDE                                  
+SWE00138304  57.9300   11.7800    5.0    ARSNAS                                      
+SWE00138858  59.3000   17.7197   25.0    NYCKLEBY                                    
+SWE00139424  60.6300   17.9800    4.0    BJORN                                       
+SWE00140018  63.3100   14.8500  270.0    LIT                                         
+SWE00140578  65.6700   15.1300  420.0    TARNAMO                                     
+TH000048459  13.3670  100.9830    2.0    CHON BURI                              48459
+UK000044841  53.7700   -0.3700    2.0    HULL                                        
+UPM00033717  48.0670   32.1500  143.0    BOBRYNETS                              33717
+US10chas019  40.5059 -101.4966 1021.1 NE ENDERS 4.0 NE                               
+US10dund015  40.3361 -101.4339 1001.0 NE WAUNETA 6.5 S                               
+US10jeff005  40.1518  -97.3339  463.9 NE FAIRBURY 8.1 W                              
+US10nuck004  40.2880  -98.2581  570.9 NE LAWRENCE 0.3 SSE                            
+US10sewa010  41.0006  -97.3461  483.1 NE GRESHAM 3.5 ESE                             
+US1AKJB0016  58.4339 -134.7657   14.0 AK JUNEAU 15.7 NW                              
+US1ALES0003  31.0923  -87.5631   96.3 AL ATMORE 6.3 NW                               
+US1ALMD0033  34.6706  -86.5150  429.2 AL HAMPTON COVE 2.1 WNW                        
+US1ARBT0015  36.3686  -94.2151  396.5 AR BENTONVILLE 0.6 W                           
+US1ARLK0011  34.7943  -91.8976   73.2 AR LONOKE 0.6 NNE                              
+US1ARWH0006  35.2439  -91.9847  177.1 AR ROMANCE 3.8 E                               
+US1AZMR0027  33.5501 -112.0431  395.6 AZ PHOENIX 7.2 NNE                             
+US1AZMR0532  33.6833 -112.3932  399.3 AZ SUN CITY WEST 3.4 WNW                       
+US1AZPM0272  31.8921 -110.9840  866.5 AZ GREEN VALLEY 2.7 NNE                        
+US1AZYV0063  34.6648 -112.3309 1492.9 AZ PRESCOTT VALLEY 4.0 NNW                     
+US1CAED0035  38.9300 -119.9575 1919.6 CA SOUTH LAKE TAHOE 1.4 ESE                    
+US1CALA0113  34.1862 -118.5577  234.7 CA HIDDEN HILLS 6.0 ENE                        
+US1CAOR0059  33.6266 -117.6994  122.5 CA LAKE FOREST 1.5 SSW                         
+US1CASD0053  33.0158 -116.8068  449.3 CA SAN DIEGO COUNTRY ESTATES 1.5               
+US1CASN0022  38.7893 -123.0220  111.3 CA CLOVERDALE 0.8 SSW                          
+US1CATH0045  39.9302 -122.4150  164.0 CA CORNING 12.4 W                              
+US1COAD0275  39.8787 -104.9674 1626.1 CO THORNTON 1.1 SW                             
+US1COBA0022  37.3087 -102.3016 1210.1 CO WALSH 5.4 SSW                               
+US1COBO0471  40.0165 -105.0949 1595.9 CO ERIE 2.7 WSW                                
+US1CODG0042  39.5350 -104.7298 1872.1 CO PARKER 2.5 NE                               
+US1CODN0159  39.6614 -104.9555 1648.7 CO DENVER 4.6 S                                
+US1COEP0267  38.7947 -104.7401 1822.4 CO COLORADO SPRINGS 5.1 ESE                    
+US1COGN0054  38.1513 -107.2982 2602.1 CO LAKE CITY 8.5 N                             
+US1COJF0333  39.6774 -105.1367 1751.1 CO LAKEWOOD 1.7 SW                             
+US1COLA0072  37.6513 -104.3243 1667.0 CO WALSENBURG 24.8 E                           
+US1COLR0193  40.6711 -105.0639 1584.0 CO WELLINGTON 3.9 SW                           
+US1COLR0654  40.5687 -105.1194 1553.0 CO FORT COLLINS 2.9 WNW                        
+US1COLR1222  40.2778 -105.0922 1520.0 CO BERTHOUD 2.0 SSW                            
+US1COMR0112  40.2382 -103.8135 1324.7 CO FORT MORGAN 2.1 SSW                         
+US1COPU0018  38.3327 -104.8300 1544.1 CO PUEBLO WEST 4.3 W                           
+US1COTL0016  38.8071 -105.2311 2593.2 CO CRIPPLE CREEK 5.1 NW                        
+US1COWE0484  40.2342 -105.0054 1541.1 CO MEAD 0.9 W                                  
+US1CTMD0015  41.3264  -72.5326   61.0 CT CLINTON 3.5 N                               
+US1DENC0027  39.6626  -75.7756   29.9 DE NEWARK 1.4 SW                               
+US1FLBW0005  26.0953  -80.1634    7.0 FL RIVERLAND 1.5 E                             
+US1FLCY0065  30.0034  -81.7002    7.9 FL GREEN COVE SPRINGS 1.6 NW                   
+US1FLHB0169  27.9833  -82.1473   39.9 FL PLANT CITY 1.9 SW                           
+US1FLLN0031  30.6033  -84.1126   43.9 FL TALLAHASSEE 14.2 NE                         
+US1FLMT0037  27.1208  -80.1954    4.6 FL STUART 5.9 SSE                              
+US1FLPN0023  27.8132  -82.7505    3.7 FL BAY PINES 1.5 E                             
+US1FLSS0007  27.0642  -82.4037    3.0 FL VENICE 2.9 SE                               
+US1GABU0013  32.5059  -81.7781   58.8 GA STATESBORO 4.4 N                            
+US1GADH0002  31.6012  -84.2450   64.9 GA ALBANY 4.4 WNW                              
+US1GAGW0043  33.9857  -84.2214  287.7 GA PEACHTREE CORNERS 1.1 N                     
+US1GAOG0015  33.9995  -83.1847  217.6 GA COLBERT 3.1 SSE                             
+US1HIHI0094  19.5714 -154.9523   51.2 HI HAWAIIAN PARADISE PARK 2.0 SE               
+US1IADK0004  43.3252  -95.1605  436.5 IA MILFORD 0.5 WSW                             
+US1IAMC0011  41.4379  -91.3350  189.9 IA NICHOLS 3.2 SSW                             
+US1IAWR0007  41.3505  -93.5729  288.0 IA INDIANOLA 0.8 SSW                           
+US1IDPY0001  44.1045 -116.9140  655.9 ID PAYETTE 2.0 NNE                             
+US1ILCP0021  39.9072  -87.9961  207.9 IL BROADLANDS 0.1 SSW                          
+US1ILDP0155  41.9636  -88.0659  222.8 IL MEDINAH 1.0 SSW                             
+US1ILKD0157  41.7068  -88.4323  199.9 IL YORKVILLE 4.5 N                             
+US1ILLS0001  41.3633  -88.8566  185.0 IL OTTAWA 1.3 NW                               
+US1ILMO0010  38.3404  -90.1028  180.7 IL WATERLOO 2.9 ENE                            
+US1ILVR0009  40.4709  -87.5838  217.0 IL HOOPESTON 4.6 E                             
+US1INAL0078  41.0951  -85.1801  248.7 IN FORT WAYNE 2.6 NW                           
+US1INDV0013  38.7942  -87.1535  143.9 IN PLAINVILLE 0.7 S                            
+US1INHS0057  39.7091  -86.3907  235.0 IN PLAINFIELD 0.6 NNW                          
+US1INLK0068  41.5417  -87.2715  195.7 IN HOBART 0.7 NNW                              
+US1INMR0149  39.8624  -86.0834  277.1 IN INDIANAPOLIS 6.8 NNE                        
+US1INPT0179  41.5204  -87.0390  258.5 IN VALPARAISO 3.0 NNE                          
+US1INWH0007  40.7373  -86.7605  209.1 IN MONTICELLO 0.7 SSE                          
+US1KSCL0016  37.2435  -97.0218  356.9 KS WINFIELD 3.4 WSW                            
+US1KSEL0109  38.8877  -99.3244  620.3 KS HAYS 0.7 NNW                                
+US1KSHP0008  37.0653  -98.0068  408.7 KS ANTHONY 6.2 SSE                             
+US1KSME0012  37.1542 -100.3978  722.7 KS MEADE 9.6 SSW                               
+US1KSPR0018  37.6908  -98.7416  591.9 KS PRATT 3.1 N                                 
+US1KSSA0038  38.8471  -97.5090  367.3 KS SALINA 6.2 ENE                              
+US1KSSU0029  37.4216  -97.3684  378.6 KS PECK 4.0 S                                  
+US1KYDV0021  37.6774  -87.0208  140.2 KY MASONVILLE 0.8 ENE                          
+US1KYMG0006  37.9159  -83.2498  286.5 KY WEST LIBERTY 0.9 ENE                        
+US1LACC0006  30.2339  -93.3205    4.6 LA SULPHUR 2.2 E                               
+US1LATG0007  30.4326  -90.2462    4.9 LA PONCHATOULA 11.8 E                          
+US1MAES0048  42.6566  -71.1305   62.5 MA ANDOVER 0.6 E                               
+US1MANF0050  42.1797  -71.3330   44.8 MA MILLIS 1.4 ENE                              
+US1MDCC0009  39.6829  -76.0771  129.8 MD COLORA 1.3 NE                               
+US1MDMG0134  39.2200  -77.2683  153.9 MD CLARKSBURG 1.4 SSE                          
+US1MECM0164  43.6748  -70.4419   69.8 ME GORHAM 0.5 SSE                              
+US1MIAN0004  42.5942  -86.1201  204.2 MI FENNVILLE 0.8 W                             
+US1MIIH0016  42.5814  -84.5697  287.7 MI MASON 6.4 W                                 
+US1MIMG0016  43.2976  -86.1531  200.6 MI TWIN LAKE 5.1 SSE                           
+US1MISW0012  43.0067  -84.1869  226.2 MI OWOSSO 1.0 NW                               
+US1MNBK0055  46.7702  -95.8044  421.2 MN DETROIT LAKES 3.0 SE                        
+US1MNCS0081  46.9159  -94.2127  401.4 MN LONGVILLE 4.9 S                             
+US1MNDK0250  44.8019  -93.1602  263.0 MN EAGAN 1.1 S                                 
+US1MNHN0209  44.9010  -93.4944  287.1 MN MINNETONKA 2.7 SW                           
+US1MNIT0051  47.6681  -93.0646  427.3 MN SIDE LAKE 2.3 W                             
+US1MNMT0004  43.5470  -94.4690  379.8 MN FAIRMONT 6.7 S                              
+US1MNRM0006  45.0438  -93.0232  282.9 MN WHITE BEAR LAKE 2.8 SSW                     
+US1MNSH0089  45.5068  -93.5271  293.2 MN PRINCETON 5.1 SSE                           
+US1MNWB0017  44.4328  -92.2693  217.3 MN LAKE CITY 0.7 SE                            
+US1MOBN0018  39.0179  -92.3653  218.8 MO COLUMBIA 4.9 NNW                            
+US1MODT0012  37.6543  -91.5270  356.9 MO SALEM 1.1 NNE                               
+US1MOJF0010  38.2616  -90.4592  150.0 MO PEVELY 3.8 WSW                              
+US1MOPT0010  39.2496  -94.7033  305.1 MO WEATHERBY LAKE 0.8 NNW                      
+US1MSAD0005  31.5576  -91.4019   62.5 MS NATCHEZ 1.0 NW                              
+US1MSRN0001  32.3138  -89.9838  131.1 MS BRANDON 2.6 NNE                             
+US1MTMC0005  47.8328 -105.4878  730.6 MT VIDA 0.3 W                                  
+US1NCAS0031  36.3092  -81.5413 1008.3 NC FLEETWOOD 1.6 W                             
+US1NCCA0006  36.3317  -76.1829    1.8 NC CAMDEN 0.7 WNW                              
+US1NCCR0015  34.7421  -76.7268    2.1 NC MOREHEAD CITY 1.2 NNE                       
+US1NCDR0062  35.9263  -75.7045    4.0 NC MANTEO 2.8 NW                               
+US1NCHN0054  35.4035  -82.5643  654.4 NC MILLS RIVER 1.1 N                           
+US1NCMK0094  35.1521  -80.7865  199.9 NC CHARLOTTE 4.1 SE                            
+US1NCOR0065  35.9270  -79.0952  157.0 NC CARRBORO 1.0 NW                             
+US1NCSK0011  36.3388  -80.3653  302.1 NC KING 4.2 N                                  
+US1NCWK0340  35.9433  -78.4898   87.5 NC WAKE FOREST 2.6 SE                          
+US1NDCV0003  48.6193  -98.1876  501.1 ND OSNABROCK 3.9 SSW                           
+US1NEDG0054  41.3674  -96.1544  341.4 NE BENNINGTON 0.1 E                            
+US1NHCR0015  44.1907  -71.2260  355.4 NH JACKSON 3.7 NW                              
+US1NJBG0003  40.9147  -73.9775   21.6 NJ TENAFLY 1.3 W                               
+US1NJMC0012  40.2528  -74.7251   25.9 NJ LAWRENCE TWP 3.0 S                          
+US1NJPS0015  40.9369  -74.2515   59.1 NJ WAYNE TWP 0.8 SSW                           
+US1NMBR0145  35.0916 -106.5922 1596.8 NM ALBUQUERQUE 2.5 SE                          
+US1NMCT0004  33.3209 -108.8861 1479.2 NM GLENWOOD 0.3 NW                             
+US1NMDA0409  32.3873 -106.4920 1321.6 NM WHITE SANDS 0.3 N                           
+US1NMLU0040  32.2600 -107.7401 1315.8 NM DEMING 0.6 E                                
+US1NMSF0013  35.6690 -105.9739 2076.9 NM SANTA FE 1.3 WSW                            
+US1NMSN0081  35.2384 -106.3226 1958.0 NM SANDIA PARK 5.5 NNE                         
+US1NVCK0065  36.1222 -115.2367  712.3 NV LAS VEGAS 5.8 S                             
+US1NYBM0040  42.0796  -76.0510  264.6 NY VESTAL 0.4 SSE                              
+US1NYER0211  43.0221  -78.5671  195.4 NY AKRON 3.6 W                                 
+US1NYOD0045  43.2406  -75.4503  149.7 NY ROME 2.2 ENE                                
+US1NYSH0003  42.5973  -74.5931  647.4 NY SUMMIT 1.3 NNW                              
+US1NYWR0015  43.4004  -73.6227  127.7 NY LAKE GEORGE 5.0 ESE                         
+US1OHDL0047  40.3053  -83.0711  277.1 OH DELAWARE 0.7 NE                             
+US1OHHD0026  40.7639  -83.8263  293.8 OH ADA 0.4 SSW                                 
+US1OHMY0062  39.6403  -84.1931  276.1 OH CENTERVILLE 2.8 W                           
+US1OKBC0017  35.4149  -99.3863  595.9 OK ELK CITY 1.6 ENE                            
+US1OKJF0003  34.0488  -98.0344  288.6 OK RYAN 5.0 WNW                                
+US1OKTL0003  36.0431  -95.9426  217.0 OK TULSA 6.0 SSW                               
+US1ORCC0077  45.4209 -122.7002  133.8 OR LAKE OSWEGO 0.6 N                           
+US1ORJC0067  42.6185 -122.8121  433.1 OR SHADY COVE 0.6 NE                           
+US1ORLA0261  44.0548 -122.7772  258.8 OR SPRINGFIELD 9.9 E                           
+US1ORPK0020  44.7701 -123.4482  105.2 OR MONMOUTH 12.1 WSW                           
+US1PAAD0072  39.8469  -77.2764  164.9 PA GETTYSBURG 2.5 WNW                          
+US1PACH0018  40.0324  -75.4935  150.6 PA MALVERN 1.1 E                               
+US1PALN0043  40.2363  -76.3323  144.8 PA BRICKERVILLE 2.5 WNW                        
+US1PAVN0014  41.3339  -79.7139  416.7 PA KENNERDELL 8.3 ENE                          
+US1RIPR0101  41.9478  -71.4473   41.8 RI LINCOLN 2.6 N                               
+US1SCBF0120  32.5140  -80.7304    7.0 SC BEAUFORT 6.5 NNW                            
+US1SCCR0217  32.6785  -80.1181    4.0 SC WADMALAW ISLAND 3.6 ENE                     
+US1SCGV0153  34.7377  -82.3053  262.1 SC SIMPSONVILLE 2.7 W                          
+US1SCLX0145  33.7029  -81.1526  129.5 SC SWANSEA 3.5 SW                              
+US1SCSM0010  33.9456  -80.3880   54.6 SC SUMTER 0.3 ENE                              
+US1SDBN0019  43.1598 -101.9088 1015.6 SD MARTIN 9.4 W                                
+US1SDHG0026  44.2937 -100.0072  458.1 SD PIERRE 16.5 ESE                             
+US1SDMH0147  43.5301  -96.7209  450.5 SD SIOUX FALLS 1.1 SSE                         
+US1TNBF0021  35.5846  -86.3032  278.0 TN BELL BUCKLE 2.9 E                           
+US1TNDV0092  36.0358  -86.7254  216.1 TN BRENTWOOD 4.4 NE                            
+US1TNKX0041  35.9168  -84.0693  310.0 TN KNOXVILLE 8.0 WSW                           
+US1TNPM0043  36.1453  -85.5164  339.2 TN COOKEVILLE 1.0 SW                           
+US1TNTP0011  35.5041  -89.6080  107.3 TN COVINGTON 4.9 SSE                           
+US1TXAS0026  29.8759  -96.2601   68.6 TX SEALY 9.6 NW                                
+US1TXBRS018  29.4307 -103.4814 1068.3 TX TERLINGUA 11.1 NE                           
+US1TXBST157  30.3606  -97.3958  156.7 TX ELGIN 1.6 WNW                               
+US1TXBXR505  29.4897  -98.4510  248.4 TX SAN ANTONIO 4.0 NE                          
+US1TXCLR003  29.4560  -96.4049   48.8 TX GARWOOD 0.7 NW                              
+US1TXCMR016  25.9751  -97.4919   10.1 TX BROWNSVILLE 3.5 N                           
+US1TXDS0004  34.8351 -102.3582 1159.8 TX HEREFORD 2.4 ENE                            
+US1TXFB0078  29.5722  -95.7479   23.8 TX RICHMOND 1.2 ESE                            
+US1TXGP0177  29.6114  -98.0117  176.2 TX SEGUIN 3.4 NW                               
+US1TXHND016  32.2325  -95.6797  135.0 TX MURCHISON 5.4 ESE                           
+US1TXHYS088  30.1765  -98.0268  340.2 TX DRIPPING SPRINGS 3.8 ESE                    
+US1TXKF0001  32.6088  -96.4428  129.8 TX CRANDALL 1.6 SSE                            
+US1TXKY0023  29.2873 -100.4145  338.0 TX BRACKETTVILLE 2.1 S                         
+US1TXMCL029  31.5440  -97.1886  176.8 TX WACO 1.8 S                                  
+US1TXMRN007  32.8234  -94.3313   86.9 TX JEFFERSON 4.4 NNE                           
+US1TXRR0001  33.8767  -95.2495  125.0 TX DETROIT 14.9 N                              
+US1TXTN0185  32.7166  -97.1658  162.2 TX PANTEGO 0.7 W                               
+US1TXTV0425  30.3651  -97.9730  249.3 TX LAKEWAY 0.4 ESE                             
+US1TXWD0011  32.6980  -95.4440  134.7 TX MINEOLA 3.4 NE                              
+US1TXWM0392  30.6347  -97.6744  228.0 TX GEORGETOWN 1.1 SE                           
+US1UTSL0096  40.6474 -111.9814 1400.3 UT TAYLORSVILLE-BENNION 2.0 WSW                
+US1VACK0002  39.1607  -77.9885  196.6 VA BERRYVILLE 0.9 NNW                          
+US1VAGH0007  37.8229  -77.9192  118.6 VA GUM SPRING 3.5 NNW                          
+US1VAMX0007  37.5426  -76.4971    3.7 VA HARTFIELD 2.9 W                             
+US1VASP0012  38.2419  -77.6935  104.5 VA SPOTSYLVANIA COURTHOUSE 6.5 WN              
+US1VTLM0011  44.4655  -72.6887  221.0 VT STOWE 0.1 W                                 
+US1WACM0025  48.0693 -123.4388  375.8 WA PORT ANGELES 8.5 S                          
+US1WAKG0162  47.6787 -122.2793  101.5 WA SEATTLE 5.6 NNE                             
+US1WAPR0024  47.0407 -122.3606  150.3 WA ELK PLAIN 1.2 SE                            
+US1WAST0005  48.8485 -117.6283  621.8 WA NORTHPORT 8.3 SE                            
+US1WIBY0014  46.5974  -91.0786  353.9 WI ASHLAND 9.8 W                               
+US1WIDN0007  44.8216  -91.6519  265.2 WI EAU CLAIRE 7.8 W                            
+US1WIMT0015  44.8704  -90.1572  383.1 WI STRATFORD 6.4 NW                            
+US1WIRK0021  42.7046  -88.8280  316.7 WI WHITEWATER 10.1 SSW                         
+US1WIWK0079  43.0267  -88.2930  306.0 WI WAUKESHA 2.9 WNW                            
+US1WVPR0011  39.2536  -79.5106  774.5 WV THOMAS 7.4 N                                
+US1WYFM0037  42.8630 -108.8652 1841.6 WY LANDER 7.3 WNW                              
+US1WYLM0273  41.1656 -104.8253 1879.7 WY CHEYENNE 2.2 NW                             
+US1WYSW0042  42.1347 -109.4400 2017.5 WY FARSON 1.6 N                                
+USC00014225  33.8333  -87.2833  113.1 AL JASPER                                      
+USC00021330  32.2617 -110.3481  973.5 AZ CASCABEL                                    
+USC00027388  32.8333 -109.7167  885.1 AZ SAFFORD                                     
+USC00031982  35.7167  -93.4000  716.9 AR DEVILS KNOB                                 
+USC00040212  38.5731 -122.4406  522.7 CA ANGWIN PACIFIC UNION COLLEGE                
+USC00042402  39.8717 -121.6108  826.0 CA DE SABLA                                    
+USC00044650  33.5567 -117.8006   64.0 CA LAGUNA BEACH #2                             
+USC00046730  35.6278 -120.6856  222.5 CA PASO ROBLES                        HCN      
+USC00048967  34.0842 -118.5989  227.1 CA TOPANGA PATROL FC-6                         
+USC00052223  39.7294 -105.0086 1592.6 CO DENVER WATER DEPT                           
+USC00056559  37.3500 -106.5333 2997.4 CO PLATORO                                     
+USC00069775  41.5536  -73.2297  198.1 CT WOODBURY                                    
+USC00087020  25.5819  -80.4361    3.0 FL PERRINE 4W                         HCN      
+USC00094070  33.2333  -84.5500  249.9 GA HARALSON                                    
+USC00101461  43.2833 -113.9500 1452.1 ID CAREY 2 S                                   
+USC00107808  42.5139 -112.8750 1432.6 ID ROCKLAND                                    
+USC00113717  39.7378  -90.7086  191.4 IL GRIGGSVILLE                                 
+USC00118189  39.7667  -89.6000  174.0 IL SPRINGFIELD 4 SE                            
+USC00124908  40.0517  -86.4750  289.6 IN LEBANON WTR WKS                             
+USC00131541  42.7200  -93.7336  352.3 IA CLARION                                     
+USC00136985  41.9172  -93.1358  308.8 IA RHODES 3E                                   
+USC00142409  37.0072  -96.2722  243.8 KS ELGIN                                       
+USC00145744  38.0231  -97.3553  439.2 KS NEWTON                                      
+USC00151046  37.2000  -86.2667  125.0 KY BROWNSVILLE LOCK 6                          
+USC00156029  37.2667  -83.6500 -999.9 KY ONEIDA (1)                                  
+USC00162688  30.2508  -90.9872    5.5 LA DUTCHTOWN #2                                
+USC00168448  32.4514  -93.8417   83.5 LA SHREVEPORT WFO                              
+USC00178353  45.4000  -68.1667  134.1 ME SPRINGFIELD                                 
+USC00189507  39.6167  -76.6333  107.0 MD WHITE HALL                                  
+USC00199227  41.6633  -70.1161    4.6 MA W HARWICH                                   
+USC00203530  46.4747  -85.5925  258.2 MI HALFWAY LAKE                                
+USC00207320  41.8069  -83.5831  198.7 MI SAMARIA                                     
+USC00213756  48.0667  -95.8500  350.5 MN HIGH LANDING 2 NW                           
+USC00219170  43.6453  -95.5803  477.9 MN WORTHINGTON 2 NNE                           
+USC00227983  33.9500  -90.7667   52.1 MS SHELBY                                      
+USC00233537  36.7000  -93.7667  399.9 MO HAILEY 3 WSW                                
+USC00237728  39.8000  -92.0333  228.9 MO SHELBYVILLE                                 
+USC00242421  45.7511 -112.7547 1630.7 MT DIVIDE                                      
+USC00245761  47.0572 -109.9511 1310.6 MT MOCCASIN EXP STN                   HCN      
+USC00249111  48.0833 -105.5333  606.9 MT WOLF POINT 5 ESE                            
+USC00254210  40.2000  -97.0333  445.0 NE JANSEN 3 NE                                 
+USC00259050  42.2950  -97.0569  457.2 NE WAYNE 4 NW                                  
+USC00266228  41.1094 -114.1208 1498.4 NV PILOT VLY-MONTELLO 11SSE                    
+USC00276949  43.7667  -71.6833  198.1 NH PLYMOUTH 1 SW                               
+USC00290915  34.4219 -106.8325 1443.2 NM BERNARDO                                    
+USC00294301  33.4000 -107.9000 2379.0 NM INMAN RCH                                   
+USC00298261  35.4500 -108.5667 2165.9 NM GALLUP RS                                   
+USC00301713  43.3167  -73.9167  223.1 NY CONKLINGVILLE DAM 2                         
+USC00305233  42.4422  -76.7575  460.2 NY MECKLENBURG 4SW                             
+USC00308406  42.1625  -74.1572  594.4 NY TANNERSVILLE 2 SE                           
+USC00313016  35.0267  -78.9742   73.2 NC FAYETTEVILLE 6W                             
+USC00318158  36.4592  -81.1528  917.8 NC SPARTA 3.5 SSW                              
+USC00326015  46.6706 -100.2294  529.4 ND MOFFIT 3 SE                        HCN      
+USC00332895  40.4100  -84.7856  285.0 OH FT RECOVERY                                 
+USC00337920  39.5500  -84.2500  243.8 OH SPRINGBORO                                  
+USC00343304  36.5442  -99.5350  618.7 OK FT SUPPLY 3SE                               
+USC00348855  35.4333  -97.3833  378.0 OK TINKER FIELD                                
+USC00353022  42.6167 -122.0833 1268.9 OR FT KLAMATH 7 SW                             
+USC00356784  42.7514 -124.5017    7.0 OR PORT ORFORD #2                              
+USC00361139  40.8414  -79.9164  304.8 PA BUTLER 2 SW                                 
+USC00364891  40.3333  -76.4833  139.9 PA LEBANON 3 W                                 
+USC00368409  40.6211  -78.1025  310.9 PA SPRUCE CREEK 2 NE                           
+USC00385290  34.3486  -80.8347  164.0 SC LONGTOWN                                    
+USC00393608  44.3628  -99.8033  518.5 SD HARROLD 12 SSW                              
+USC00400876  35.2650  -88.9889  129.2 TN BOLIVAR WTR WKS                             
+USC00405828  36.0333  -87.6667  166.1 TN MCEWEN 5 S                                  
+USC00410345  26.8339  -97.7078    7.6 TX ARMSTRONG 4SE                               
+USC00412020  32.1183  -96.3256  114.6 TX CORSICANA 8 E                               
+USC00413778  31.1964  -95.1461  106.7 TX GROVETON                                    
+USC00415454  29.2358  -98.8433  220.1 TX LYTLE 3W                                    
+USC00417299  29.2833  -96.6333   46.0 TX PROVIDENT CITY                              
+USC00419129  26.4000  -98.3500   61.0 TX TRI CITY AP                                 
+USC00422561  37.7697 -113.6556 1569.7 UT ENTERPRISE BERYL JCT                        
+USC00427729  39.6842 -111.2053 2650.8 UT SCOFIELD-SKYLINE MINE              HCN      
+USC00440216  38.8167  -77.2000   95.1 VA ANNANDALE                                   
+USC00446169  36.6167  -82.1833  531.0 VA NORTH BRISTOL SUB STN                       
+USC00452037  46.2167 -117.8500  714.1 WA DAYTON 9 SE                                 
+USC00456887  46.6333 -123.1833   85.0 WA RAINBOW FALLS PARK 2 E                      
+USC00463627  39.3439  -80.0281  339.2 WV GRAFTON                                     
+USC00470080  43.4231  -88.3522  294.1 WI ALLENTON WWTP                               
+USC00476357  44.9461  -90.5517  377.3 WI OWEN 1E                                     
+USC00482230  44.6167 -106.9333 1460.0 WY CROW HILL                                   
+USC00488003  41.4167 -106.5333 2255.5 WY SARATOGA NEAR                               
+USC00502730  61.4667 -149.1667   11.6 AK EKLUTNA PROJECT                             
+USC00507221  58.3000 -134.3333  335.3 AK PERSERVERENCE MINE                          
+USC00511207  21.9833 -159.5333  161.8 HI HANAPEPE VALLEY                             
+USC00515560  22.0242 -159.3867  115.8 HI LIHUE VRTY STN 1062.1                       
+USC00519432  19.8842 -155.1225   61.0 HI WAILEA 137.4                                
+USR0000AWIG  63.8122 -150.0500  524.3 AK WIGAND ALASKA                               
+USR0000CMOD  41.4589 -120.3536 1335.0 CA MODOC NWR CALIFORNIA                        
+USR0000IDES  41.5333  -96.0833  223.1 IA DESOTO IOWA                                 
+USR0000MSTM  48.7375 -113.4305 1389.9 MT ST. MARY MONTANA                            
+USR0000OPHI  42.8264 -118.9361 1481.3 OR P-HILL (FRENCHGLEN) OREGON                  
+USS0005K06S  39.9200 -105.7600 2950.5 CO Arrow                                       
+USS0010J23S  40.8400 -110.6600 2956.6 UT Buck Pasture                                
+USS0015H04S  41.7600 -115.6900 2042.2 NV Big Bend                                    
+USS0045L01S  60.5500 -145.7500  428.2 AK Mt. Eyak                                    
+USW00003953  35.8356  -90.6442   78.9 AR JONESBORO MUNI AP                           
+USW00013769  36.8167  -76.0333    7.0 VA OCEANA NAS                                  
+USW00014837  43.1406  -89.3453  261.8 WI MADISON DANE CO RGNL AP                72641
+USW00024011  46.7708 -100.7606  534.9 ND BISMARCK                       GSN     72764
+USW00045714  52.7167  174.1000   34.1 AK SHEMYA ISLAND                               
+USW00064776  44.6392  -73.4631   50.3 NY PLATTSBURGH INTL AP                         
+USW00094085  44.0194 -100.3531  647.4 SD PIERRE 24 S                        CRN      
+UY000001909 -32.8200  -57.0300  118.0    LAS FLORES (GRECO)                          
+VMW00041015  11.9667  109.2333   11.3    CAM RANH BAY                                
+WA007833550 -22.4200   16.7000 1545.0    KALIBER                                     

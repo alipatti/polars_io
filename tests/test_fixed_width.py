@@ -1,48 +1,68 @@
-import gzip
 from pathlib import Path
 
-import pandas as pd
 import polars as pl
 import pytest
-import requests
+from polars._typing import PolarsDataType
 from polars.testing import assert_frame_equal
 
 import polars_io
 
-URL = "https://seer.cancer.gov/popdata/yr1969_2024.20ages/ma.1969_2024.20ages.txt.gz"
+DATA = Path(__file__).parent / "data"
 
-COL_LENGTHS = {
-    "Year": (0, 4),
-    "State postal abbreviation": (4, 6),
-    "State FIPS code": (6, 8),
-    "County FIPS code": (8, 11),
-    "Race": (13, 14),
-    "Origin": (14, 15),
-    "Sex": (15, 16),
-    "Age": (16, 18),
-    "Population": (18, 26),
+# column locations and expected types for each checked-in file
+# see tests/data/README.md for sources
+FIXTURES: dict[str, dict[str, tuple[tuple[int, int], PolarsDataType]]] = {
+    "ghcnd-stations": {
+        "id": ((0, 11), pl.String),
+        "latitude": ((12, 20), pl.Float64),
+        "longitude": ((21, 30), pl.Float64),
+        "elevation": ((31, 37), pl.Float64),
+        "state": ((38, 40), pl.String),
+        "name": ((41, 71), pl.String),
+        "gsn_flag": ((72, 75), pl.String),
+        "hcn_crn_flag": ((76, 79), pl.String),
+        "wmo_id": ((80, 85), pl.Int64),
+    },
+    "ghcnd-countries": {
+        "code": ((0, 2), pl.String),
+        "name": ((3, 64), pl.String),
+    },
+    "seer-ma": {
+        "year": ((0, 4), pl.Int64),
+        "state": ((4, 6), pl.String),
+        "state_fips": ((6, 8), pl.Int64),
+        "county_fips": ((8, 11), pl.Int64),
+        "race": ((13, 14), pl.Int64),
+        "origin": ((14, 15), pl.Int64),
+        "sex": ((15, 16), pl.Int64),
+        "age": ((16, 18), pl.Int64),
+        "population": ((18, 26), pl.Int64),
+    },
 }
 
 
-def test_fwf(data=Path("./data/fwf/seer.txt")):
-    if not data.exists():
-        with requests.get(URL) as r:
-            print("Getting SEER data")
-            data.parent.mkdir(exist_ok=True, parents=True)
-            data.write_bytes(gzip.decompress(r.content))
+def col_locations(name: str) -> dict[str, tuple[int, int]]:
+    return {col: location for col, (location, _) in FIXTURES[name].items()}
 
-    ours = polars_io.read_fwf(data, COL_LENGTHS)
-    pandas = pl.from_pandas(
-        pd.read_fwf(data, colspecs=list(COL_LENGTHS.values()), header=None)
-    )
 
-    pandas.columns = list(COL_LENGTHS.keys())
-
-    assert_frame_equal(ours, pandas)
+@pytest.mark.parametrize("name", FIXTURES)
+def test_fwf_matches_expected_values(name: str):
+    """Read real-world files into the values and types recorded alongside them."""
+    schema = {col: dtype for col, (_, dtype) in FIXTURES[name].items()}
 
     assert_frame_equal(
-        polars_io.read_fwf(data, COL_LENGTHS, n_rows=1000),
-        polars_io.read_fwf(data, COL_LENGTHS).head(1000),
+        polars_io.read_fwf(DATA / f"{name}.txt", col_locations(name)),
+        pl.read_csv(DATA / f"{name}.expected.csv", schema=schema),
+    )
+
+
+def test_fwf_n_rows_limits_rows_read():
+    """Read only the first `n_rows` rows when asked."""
+    file, cols = DATA / "seer-ma.txt", col_locations("seer-ma")
+
+    assert_frame_equal(
+        polars_io.read_fwf(file, cols, n_rows=100),
+        polars_io.read_fwf(file, cols).head(100),
     )
 
 

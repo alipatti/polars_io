@@ -1,0 +1,2 @@
+# keep fixture whitespace and line endings byte-for-byte
+tests/data/*.txt -text
