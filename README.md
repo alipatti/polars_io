@@ -1,7 +1,6 @@
 # polars_io
 
-Lazily read fixed-width files
-(`.txt`, `.dat`, etc.) in [`polars`](https://pola.rs).
+Lazily read fixed-width files (`.txt`, `.dat`, etc.) in [`polars`](https://pola.rs).
 
 ## Installation
 
@@ -50,10 +49,6 @@ help(pio.scan_fwf)
 Previous versions of this package provided other IO formats.
 These are now covered by other projects:
 
-- [`ffwf`](https://github.com/abstractqqq/ffwf) reads
-  and writes fixed-width files with via Rust core.
-  It's much heavier, but it likely faster for compliant files.
-- [`polars_readstat`](https://github.com/jrothbaum/polars_readstat)
-  and [`pyreadstat`](https://github.com/Roche/pyreadstat) both read SAS,
-  Stata, and SPSS files into Polars.
+- [`ffwf`](https://github.com/abstractqqq/ffwf) reads and writes fixed-width files with via Rust core. It's much heavier, but it likely faster for compliant files.
+- [`polars_readstat`](https://github.com/jrothbaum/polars_readstat) and [`pyreadstat`](https://github.com/Roche/pyreadstat) both read SAS, Stata, and SPSS files into Polars.
 - `pl.scan_lines` and `pl.read_lines` are now built into `polars`.
