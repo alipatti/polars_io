@@ -44,19 +44,19 @@ pio.read_fwf("populations.txt", col_locations)
 
 See [the documentation](https://alipatti.com/polars_io) for more info.
 
-## SAS and Stata Files
+## Related Projects
 
-Versions after 0.5.0 no longer read SAS or Stata files.
-Use one of these instead:
+- [`ffwf`](https://github.com/abstractqqq/ffwf) reads
+  and writes fixed-width files with a Rust core.
+  It is faster, but requires every record to have the same length in bytes.
+- [`polars_readstat`](https://github.com/jrothbaum/polars_readstat) reads
+  SAS (`.sas7bdat`), Stata (`.dta`), and SPSS (`.sav`) files.
+- [`pyreadstat`](https://github.com/Roche/pyreadstat) reads SAS transport
+  (`.xpt`) files with `output_format="polars"`.
+- `pl.scan_lines` and `pl.read_lines` are built into `polars`
+  and read newline-delimited files.
 
-- [`polars_readstat`](https://github.com/jrothbaum/polars_readstat)
-  for `.sas7bdat` and `.dta` files.
-- [`pyreadstat`](https://github.com/Roche/pyreadstat) with
-  `output_format="polars"` for `.xpt` files.
-
-Pin `polars_io==0.5.0` to keep the old readers.
-
-## Newline-Delimited Files
-
-Versions after 0.5.0 no longer include `scan_lines` and `read_lines`.
-Use the built-in `pl.scan_lines` and `pl.read_lines` instead.
+Versions of `polars_io` up to 0.5.0 read SAS, Stata,
+and newline-delimited files themselves.
+Later versions only read fixed-width files,
+so use the projects above or pin `polars_io==0.5.0`.
