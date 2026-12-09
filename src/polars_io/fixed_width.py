@@ -6,6 +6,7 @@ from typing import no_type_check
 import polars as pl
 from beartype import beartype
 from beartype.door import is_bearable
+from polars._typing import PolarsDataType
 
 from polars_io.common import _make_eager
 
@@ -35,17 +36,24 @@ def _standardize_col_locations(locs: ColLocations) -> NameStartEnd:
 RAW_LINE = "raw"
 
 
-def _extract_columns(col_locations: NameStartEnd) -> list[pl.Expr]:
+def _extract_columns(
+    col_locations: NameStartEnd,
+    *,
+    strip_whitespace: bool,
+) -> list[pl.Expr]:
+    def extract(start: int, end: int) -> pl.Expr:
+        field = pl.col(RAW_LINE).str.slice(start, end - start)
+
+        return field.str.strip_chars().replace("", None) if strip_whitespace else field
+
     return [
-        pl.col(RAW_LINE).str.slice(start, end - start).alias(name)
-        for name, (start, end) in col_locations.items()
+        extract(start, end).alias(name) for name, (start, end) in col_locations.items()
     ]
 
 
 def _infer_schema(lf: pl.LazyFrame, n_rows: int) -> pl.Schema:
-    # HACK:
-    # write a small number of rows to csv and then reread to infer schema
-    # hacky, but it works and there doesn't seem to be a better way
+    # polars only exposes its type inference through the csv reader,
+    # so round-trip a sample of rows through csv
     # see: https://github.com/pola-rs/polars/issues/2043
     return pl.read_csv(lf.head(n_rows).collect().write_csv().encode()).schema
 
@@ -55,6 +63,9 @@ def scan_fwf(
     cols: ColLocations,
     infer_schema: bool = True,
     infer_schema_length: int = 100,
+    *,
+    strip_whitespace: bool = True,
+    schema_overrides: Mapping[str, PolarsDataType] | None = None,
     **kwargs,
 ) -> pl.LazyFrame:
     """
@@ -74,16 +85,24 @@ def scan_fwf(
     infer_schema_length
         The number of rows to use for schema inference.
 
+    strip_whitespace
+        Whether to strip leading and trailing whitespace from each field and read blank fields as null. If false, padded numbers are read as strings.
+
+    schema_overrides
+        Data types for specific columns, taking precedence over inferred types.
+
     kwargs
         Other kwargs to pass to [`pl.scan_lines`](https://docs.pola.rs/api/python/stable/reference/api/polars.scan_lines.html).
     """
     col_locations = _standardize_col_locations(cols)
 
     lf = pl.scan_lines(file, name=RAW_LINE, **kwargs).select(
-        _extract_columns(col_locations)
+        _extract_columns(col_locations, strip_whitespace=strip_whitespace)
     )
 
-    return lf.cast(_infer_schema(lf, infer_schema_length)) if infer_schema else lf
+    inferred = _infer_schema(lf, infer_schema_length) if infer_schema else {}
+
+    return lf.cast({**inferred, **(schema_overrides or {})})
 
 
 read_fwf = _make_eager(scan_fwf)
