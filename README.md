@@ -22,6 +22,10 @@ import polars_io as pio
 col_locations = {"year": (10, 14), "population": (14, 20)}
 lf = pio.scan_fwf("populations.txt", col_locations)
 
+# Or give (name, width) pairs in file order.
+col_widths = [(None, 10), ("year", 4), ("population", 6)]
+lf = pio.scan_fwf("populations.txt", col_widths)
+
 # Get its schema.
 lf.collect_schema()
 
