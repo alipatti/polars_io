@@ -90,7 +90,7 @@ def scan_fwf(
         Data types for specific columns, taking precedence over inferred types.
 
     kwargs
-        Other kwargs to pass to [`pl.scan_lines`](https://docs.pola.rs/api/python/stable/reference/api/polars.scan_lines.html).
+        Other kwargs to pass to `pl.scan_lines`.
     """
     col_locations = _standardize_col_locations(cols)
 

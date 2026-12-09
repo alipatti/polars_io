@@ -1,7 +1,4 @@
-"""
-.. include:: ../../README.md
-   :start-line: 1
-"""  # noqa
+"""Lazily read fixed-width files in polars."""
 
 import importlib.metadata
 from collections.abc import Callable
@@ -12,8 +9,6 @@ import polars as pl
 from polars_io.fixed_width import scan_fwf
 
 __version__ = importlib.metadata.version("polars_io")
-
-__docformat__ = "numpy"
 
 P = ParamSpec("P")
 

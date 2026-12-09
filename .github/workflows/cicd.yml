@@ -1,4 +1,4 @@
-name: Test, Publish, and Build Documentation
+name: Test and Publish
 
 on:
   push:
@@ -33,32 +33,3 @@ jobs:
       # build and publish package to pypi
       - run: uv build
       - run: uv publish --trusted-publishing always
-
-  docs:
-    needs: pypi # ensure upload was successful
-
-    runs-on: ubuntu-latest
-
-    permissions:
-      pages: write
-      id-token: write
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
-
-      - name: Build docs
-        run: |
-          git clone https://github.com/nxtlo/syn/ # get theme
-          uv run pdoc -o docs/ -t syn/rust/ src/* # build docs with theme
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs/
-
-      - id: deployment
-        uses: actions/deploy-pages@v4
