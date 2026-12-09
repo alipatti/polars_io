@@ -3,6 +3,7 @@ name = "polars-io"
 version = "0.5.0"
 description = "Lazy and eager reading of fixed-width files into Polars"
 readme = "README.md"
+keywords = ["polars", "fixed-width", "fixed width", "fwf", "io"]
 authors = [
     { name = "Alistair Pattison", email = "alistairpattison@gmail.com" }
 ]
