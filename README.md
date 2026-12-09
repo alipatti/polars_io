@@ -5,9 +5,9 @@ Lazily read fixed-width files (`.txt`, `.dat`, etc.) in [`polars`](https://pola.
 ## Installation
 
 ```bash
-pip install polars_io
-# Or:
 uv add polars_io
+# or
+pip install polars_io
 ```
 
 ## Usage
