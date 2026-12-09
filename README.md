@@ -30,14 +30,14 @@ lf.collect_schema()
 # take a look at the first few rows.
 lf.head().collect()
 
-# projection and predicate pushdown work!
+# only the columns you use are parsed.
 (
     lf.filter(pl.col("year").is_between(2000, 2010))
     .select(pl.col("population").mean())
     .collect()
 )
 
-# eager versions of all functions are also available.
+# an eager version is also available.
 pio.read_fwf("populations.txt", col_locations)
 
 # see the docstring for other options.
