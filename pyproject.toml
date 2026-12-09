@@ -8,7 +8,6 @@ authors = [
 ]
 requires-python = ">=3.10"
 dependencies = [
-    "beartype>=0.21.0",
     "polars>=1.38.1",
 ]
 

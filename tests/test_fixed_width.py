@@ -99,3 +99,27 @@ def test_fwf_schema_overrides_take_precedence(padded_file: Path, infer_schema: b
 
     assert df.get_column("id").to_list() == ["0012", "7", "345"]
     assert df.schema["amount"] == (pl.Float64 if infer_schema else pl.String)
+
+
+def test_fwf_accepts_name_width_pairs(padded_file: Path):
+    """Read the same frame from `(name, width)` pairs as from `(start, end)` pairs."""
+    widths = [("id", 4), ("amount", 4), ("name", 4)]
+
+    assert_frame_equal(
+        polars_io.read_fwf(padded_file, widths),
+        polars_io.read_fwf(padded_file, PADDED_COLS),
+    )
+
+
+def test_fwf_skips_unnamed_fields(padded_file: Path):
+    """Discard fields whose name is `None`."""
+    df = polars_io.read_fwf(padded_file, [("id", 4), (None, 4), ("name", 4)])
+
+    assert df.columns == ["id", "name"]
+    assert df.get_column("name").to_list() == ["ab", "c", "de"]
+
+
+def test_fwf_rejects_invalid_column_locations(padded_file: Path):
+    """Raise a `TypeError` for column locations of an unsupported type."""
+    with pytest.raises(TypeError, match="Column locations"):
+        polars_io.read_fwf(padded_file, "id")  # type: ignore

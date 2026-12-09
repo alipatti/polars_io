@@ -1,14 +1,9 @@
 from collections.abc import Mapping, Sequence
 from itertools import accumulate
 from pathlib import Path
-from typing import no_type_check
 
 import polars as pl
-from beartype import beartype
-from beartype.door import is_bearable
 from polars._typing import PolarsDataType
-
-from polars_io.common import _make_eager
 
 # ways to specify column locations
 NameStartEnd = Mapping[str, tuple[int, int]]
@@ -17,20 +12,23 @@ NameLength = Sequence[tuple[str | None, int]]  # none as name => discard
 ColLocations = NameStartEnd | NameLength
 
 
-@beartype
-@no_type_check
 def _standardize_col_locations(locs: ColLocations) -> NameStartEnd:
-    if is_bearable(locs, NameStartEnd):
+    if isinstance(locs, Mapping):
         return locs
 
-    if is_bearable(locs, NameLength):
+    if isinstance(locs, Sequence) and not isinstance(locs, str):
         names, lengths = zip(*locs)
 
-        locations = [
-            (end - length, end) for end, length in zip(accumulate(lengths), lengths)
-        ]
+        return {
+            name: (end - length, end)
+            for name, length, end in zip(names, lengths, accumulate(lengths))
+            if name is not None
+        }
 
-        return {name: loc for name, loc in zip(names, locations) if name is not None}
+    raise TypeError(
+        "Column locations must be a mapping of name to (start, end) "
+        f"or a sequence of (name, width) pairs, not {type(locs).__name__}."
+    )
 
 
 RAW_LINE = "raw"
@@ -103,6 +101,3 @@ def scan_fwf(
     inferred = _infer_schema(lf, infer_schema_length) if infer_schema else {}
 
     return lf.cast({**inferred, **(schema_overrides or {})})
-
-
-read_fwf = _make_eager(scan_fwf)
