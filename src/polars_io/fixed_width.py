@@ -56,6 +56,19 @@ def _infer_schema(lf: pl.LazyFrame, n_rows: int) -> pl.Schema:
     return pl.read_csv(lf.head(n_rows).collect().write_csv().encode()).schema
 
 
+def _parse(name: str, dtype: PolarsDataType) -> pl.Expr:
+    # polars can't cast strings to booleans or temporal types
+    col = pl.col(name)
+
+    if dtype == pl.Boolean:
+        return col.str.to_lowercase() == "true"
+
+    if dtype.is_temporal():
+        return col.str.strptime(dtype)
+
+    return col.cast(dtype)
+
+
 def scan_fwf(
     file: str | Path,
     cols: ColLocations,
@@ -75,7 +88,7 @@ def scan_fwf(
         The file to read.
 
     cols
-        The locations of the relevant columns in the fixed-width file. Either a mapping from column names to `(start, end)` pairs or a sequence of `(name, width)` pairs.
+        The locations of the relevant columns in the fixed-width file. Either a mapping from column names to `(start, end)` pairs or a sequence of `(name, width)` pairs. Positions are zero-indexed character offsets and `end` is exclusive.
 
     infer_schema
         Whether to infer column types from the first `infer_schema_length` rows. If false, read every column as a string.
@@ -87,7 +100,7 @@ def scan_fwf(
         Whether to strip leading and trailing whitespace from each field and read blank fields as null. If false, padded numbers are read as strings.
 
     schema_overrides
-        Data types for specific columns, taking precedence over inferred types.
+        Data types for specific columns, taking precedence over inferred types. For example, use `pl.String` to keep leading zeros.
 
     kwargs
         Other kwargs to pass to `pl.scan_lines`.
@@ -100,4 +113,6 @@ def scan_fwf(
 
     inferred = _infer_schema(lf, infer_schema_length) if infer_schema else {}
 
-    return lf.cast({**inferred, **(schema_overrides or {})})
+    schema = {**inferred, **(schema_overrides or {})}
+
+    return lf.with_columns(_parse(name, dtype) for name, dtype in schema.items())

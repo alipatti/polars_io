@@ -143,3 +143,19 @@ def test_fwf_rejects_invalid_column_locations(padded_file: Path):
     """Raise a `TypeError` for column locations of an unsupported type."""
     with pytest.raises(TypeError, match="Column locations"):
         polars_io.read_fwf(padded_file, "id")  # type: ignore
+
+
+def test_fwf_parses_booleans_and_dates(tmp_path: Path):
+    """Read inferred booleans and overridden dates, which polars cannot cast to."""
+    file = tmp_path / "typed.txt"
+    file.write_text("true 2020-01-02\nFALSE2021-03-04\n               \n")
+
+    df = polars_io.read_fwf(
+        file,
+        {"flag": (0, 5), "day": (5, 15)},
+        schema_overrides={"day": pl.Date},
+    )
+
+    assert df.schema == {"flag": pl.Boolean, "day": pl.Date}
+    assert df.get_column("flag").to_list() == [True, False, None]
+    assert df.get_column("day").dt.year().to_list() == [2020, 2021, None]
