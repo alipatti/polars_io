@@ -1,8 +1,10 @@
 [project]
 name = "polars-io"
-version = "0.6.0"
+version = "0.6.1"
 description = "Lazy and eager reading of fixed-width files into Polars"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 keywords = ["polars", "fixed-width", "fixed width", "fwf", "io"]
 authors = [
     { name = "Alistair Pattison", email = "alistairpattison@gmail.com" }
